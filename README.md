@@ -1,5 +1,9 @@
 # Project Bicycle
 
+**Reproducing the frozen build** · Start with the [0.10.0 freeze record](build/public-release-freeze.json). Older walkthroughs may name a different package. Keep the instructions, inputs and expected outputs from the same revision.
+
+For the maintained CLI, visit [Project Sanctuary](https://github.com/Lucid-Studios/Project-Sanctuary). Bicycle remains independently usable for historical comparison. This guide leaves the frozen source and evidence unchanged.
+
 Project Bicycle is a standalone cold-test tool body for Project Sanctuary.
 
 It gives researchers a small, buildable package for testing governed cognition

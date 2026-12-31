@@ -468,3 +468,8 @@ Useful reports include:
 
 Do not publish private paths, secrets, local corpora, private logs, model
 payloads, or operator-sensitive material in public issues.
+
+
+## Software release policy
+
+New Lucid Studios software releases use the [MIT terms](MIT.txt). This policy does not change the [original notice](LICENSE.md) for the frozen material or the terms of previously published artifacts. Consult the license packaged with each release.

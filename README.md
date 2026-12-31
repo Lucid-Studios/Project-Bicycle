@@ -1,5 +1,9 @@
 # Project Bicycle
 
+**Reproducing the frozen build** · Start with the [0.10.0 freeze record](build/public-release-freeze.json). Older walkthroughs may name a different package. Keep the instructions, inputs and expected outputs from the same revision.
+
+For the maintained CLI, visit [Project Sanctuary](https://github.com/Lucid-Studios/Project-Sanctuary). Bicycle remains independently usable for historical comparison. This guide leaves the frozen source and evidence unchanged.
+
 Project Bicycle is a standalone cold-test tool body for Project Sanctuary.
 
 It gives researchers a small, buildable package for testing governed cognition
@@ -464,3 +468,8 @@ Useful reports include:
 
 Do not publish private paths, secrets, local corpora, private logs, model
 payloads, or operator-sensitive material in public issues.
+
+
+## Software release policy
+
+New Lucid Studios software releases use the [MIT terms](MIT.txt). This policy does not change the [original notice](LICENSE.md) for the frozen material or the terms of previously published artifacts. Consult the license packaged with each release.
